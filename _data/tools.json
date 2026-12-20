@@ -3179,6 +3179,14 @@
     "url": "https://tools.cookie6.com"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Free browser cutting list optimizer for steel bars and profiles: enter required lengths and stock length, get cutting patterns and total waste.",
+    "featured": false,
+    "name": "SteelFlow Cutting Optimizer",
+    "pricing": "Free",
+    "url": "https://ultratechai.net/steelflow/cutting-optimizer/"
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
